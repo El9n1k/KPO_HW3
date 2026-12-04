@@ -1,0 +1,22 @@
+<Solution>
+  <Folder Name="/AnalyzeService/">
+    <Project Path="AnalyzeService/AnalyzeService.Host/AnalyzeService.Host.csproj" />
+    <Project Path="AnalyzeService/AnalyzeService.Infrastructure/AnalyzeService.Infrastructure.csproj" />
+    <Project Path="AnalyzeService/AnalyzeService.Models/AnalyzeService.Models.csproj" />
+    <Project Path="AnalyzeService/AnalyzeService.Presentation/AnalyzeService.Presentation.csproj" />
+    <Project Path="AnalyzeService/AnalyzeService.UseCases/AnalyzeService.UseCases.csproj" />
+  </Folder>
+  <Folder Name="/GatewayService/">
+    <Project Path="GatewayService/GatewayService.Host/GatewayService.Host.csproj" />
+    <Project Path="GatewayService/GatewayService.Infrastructure/GatewayService.Infrastructure.csproj" />
+    <Project Path="GatewayService/GatewayService.Presentation/GatewayService.Presentation.csproj" />
+    <Project Path="GatewayService/GatewayService.UseCases/GatewayService.UseCases.csproj" />
+  </Folder>
+  <Folder Name="/StoreService/">
+    <Project Path="StoreService/StoreService.Host/StoreService.Host.csproj" />
+    <Project Path="StoreService/StoreService.Infrastructure/StoreService.Infrastructure.csproj" />
+    <Project Path="StoreService/StoreService.Models/StoreService.Models.csproj" />
+    <Project Path="StoreService/StoreService.Presentation/StoreService.Presentation.csproj" />
+    <Project Path="StoreService/StoreService.UseCases/StoreService.UseCases.csproj" />
+  </Folder>
+</Solution>

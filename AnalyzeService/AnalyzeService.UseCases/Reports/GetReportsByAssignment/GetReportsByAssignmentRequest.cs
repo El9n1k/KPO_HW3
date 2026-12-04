@@ -1,0 +1,3 @@
+namespace AnalyzeService.UseCases.Reports.GetReportsByAssignment;
+
+public sealed record GetReportsByAssignmentRequest(string AssignmentId);

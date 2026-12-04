@@ -1,0 +1,3 @@
+namespace GatewayService.UseCases.Reports.GetReportsByAssignment;
+
+public sealed record GetReportsByAssignmentRequest(string AssignmentId);

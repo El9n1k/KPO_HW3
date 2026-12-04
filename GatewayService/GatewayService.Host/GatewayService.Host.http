@@ -1,0 +1,6 @@
+@GatewayService.Host_HostAddress = http://localhost:5118
+
+GET {{GatewayService.Host_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
